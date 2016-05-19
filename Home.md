@@ -6,7 +6,7 @@
 
 [ZIP jossa vain yksi ajettava tiedosto](https://github.com/lautaloader/lloader/raw/master/Downloads/One_executable/lautaloader101_onefile.zip)
 
-[Python .py file](https://github.com/lautaloader/lloader/blob/master/lautaloader.py)
+[Python .py file](https://github.com/lautaloader/lloader/blob/master/lautaloader101.py)
 
 ## Mitä eroa näillä on?
 .py-tiedoston ajamiseen tarvitset Python-tulkin.
