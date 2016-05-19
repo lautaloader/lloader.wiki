@@ -2,9 +2,9 @@
 
 ## Latauslinkit:
 
-[ZIP jossa eritellyt tiedostot ja kansiot:](https://github.com/lautaloader/lloader/raw/master/Downloads/One_directory/lautaloader_onedir.zip)
+[ZIP jossa eritellyt tiedostot ja kansiot:](https://github.com/lautaloader/lloader/raw/master/Downloads/One_directory/lautaloader101_onedir.zip)
 
-[ZIP jossa vain yksi ajettava tiedosto](https://github.com/lautaloader/lloader/raw/master/Downloads/One_executable/lautaloader_onefile.zip)
+[ZIP jossa vain yksi ajettava tiedosto](https://github.com/lautaloader/lloader/raw/master/Downloads/One_executable/lautaloader101_onefile.zip)
 
 [Python .py file](https://github.com/lautaloader/lloader/blob/master/lautaloader.py)
 
@@ -22,7 +22,7 @@ Kaikki versiot ohjelmasta toimivat muutoin identtisesti.
 ***
 
 Python-koodi on muutettu tiedostosta "lautaloader.py" ajettavaksi "pyinstaller"-ohjelmalla ja asetuksilla:
-"pyinstaller --onedir --windowed lautaloader.py" sekä
-"pyinstaller --onefile --windowed lautaloader.py"
+"pyinstaller --onedir --windowed --icon burgers_icon.ico lautaloader.py" sekä
+"pyinstaller --onefile --windowed --icon burgers_icon.ico lautaloader.py"
 
 Testattu toimivaksi Windows 7:lla. Muista käyttöjärjestelmistä ei tietoa, mutta pitäisi toimia ihan yhtälaisesti.
