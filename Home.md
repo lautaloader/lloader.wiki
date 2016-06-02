@@ -1,21 +1,25 @@
 # Wiki
 
+## [Ohjelman käyttöapu](https://github.com/lautaloader/lloader/wiki/K%C3%A4ytt%C3%B6-apu-apustus)
+
 ## Latauslinkit:
+
+### [ZIP jossa vain yksi ajettava tiedosto](https://github.com/lautaloader/lloader/raw/master/Downloads/One_executable/lautaloader101_onefile.zip) (suositeltu)
 
 [ZIP jossa eritellyt tiedostot ja kansiot:](https://github.com/lautaloader/lloader/raw/master/Downloads/One_directory/lautaloader101_onedir.zip)
 
-[ZIP jossa vain yksi ajettava tiedosto](https://github.com/lautaloader/lloader/raw/master/Downloads/One_executable/lautaloader101_onefile.zip)
+
 
 [Python .py file](https://github.com/lautaloader/lloader/blob/master/lautaloader101.py)
 
 ## Mitä eroa näillä on?
 Pelkän .py-tiedoston ajamiseen tarvitset Python-tulkin.
 
-ZIP-tiedostoissa on sisällytettynä tulkki ja tarvittavat lähdetiedostot valmiina käyttöön.
-
-ZIP joka sisältää **tiedostot ja kansiot eriteltyinä** avaa ohjelman hieman nopeammin.
+Kaikissa ZIP-tiedostoissa on sisällytettynä tulkki ja tarvittavat lähdetiedostot valmiina käyttöön.
 
 ZIP joka sisältää **pelkän ajettavan exe-tiedoston** avaa ohjelman hieman hitaammin, mutta on "kätevämpi".
+
+ZIP joka sisältää **tiedostot ja kansiot eriteltyinä** avaa ohjelman hieman nopeammin.
 
 Kaikki versiot ohjelmasta toimivat muutoin identtisesti.
 
