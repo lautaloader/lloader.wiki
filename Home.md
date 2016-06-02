@@ -9,13 +9,13 @@
 [Python .py file](https://github.com/lautaloader/lloader/blob/master/lautaloader101.py)
 
 ## Mitä eroa näillä on?
-.py-tiedoston ajamiseen tarvitset Python-tulkin.
+Pelkän .py-tiedoston ajamiseen tarvitset Python-tulkin.
 
 ZIP-tiedostoissa on sisällytettynä tulkki ja tarvittavat lähdetiedostot valmiina käyttöön.
 
-ZIP joka sisältää tiedostot ja kansiot eriteltyinä avaa ohjelman hieman nopeammin.
+ZIP joka sisältää **tiedostot ja kansiot eriteltyinä** avaa ohjelman hieman nopeammin.
 
-ZIP joka sisältää pelkän ajettavan exe-tiedoston avaa ohjelman hieman hitaammin, mutta on "kätevämpi".
+ZIP joka sisältää **pelkän ajettavan exe-tiedoston** avaa ohjelman hieman hitaammin, mutta on "kätevämpi".
 
 Kaikki versiot ohjelmasta toimivat muutoin identtisesti.
 
@@ -25,4 +25,6 @@ Python-koodi on muutettu tiedostosta "lautaloader.py" ajettavaksi "pyinstaller"-
 "pyinstaller --onedir --windowed --icon burgers_icon.ico lautaloader.py" sekä
 "pyinstaller --onefile --windowed --icon burgers_icon.ico lautaloader.py"
 
-Testattu toimivaksi Windows 7:lla. Muista käyttöjärjestelmistä ei tietoa, mutta pitäisi toimia ihan yhtälaisesti.
+ikoni saatavilla erikseen
+
+Toimii ainakin Windows 7 ja 10.
