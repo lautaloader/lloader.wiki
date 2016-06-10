@@ -51,3 +51,6 @@ Valitse tästä tallennuskansion sijainti.
 **13. Download**
 
 Kun kaikki on valmiina, paina tästä aloittaaksesi lataukset.
+
+
+_apustus kuva ei välttämättä ole ohjelman uusimmasta versiosta_
