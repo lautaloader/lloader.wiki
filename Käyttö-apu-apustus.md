@@ -2,7 +2,7 @@
 
 **1. All**
 
-Lataa kaikki langan mediat. (v1.01 ei lataa youtube-videoita tai naamapalmu-upotteita)
+Lataa kaikki langan mediat. (Youtube-videoita tai Naamapalmun mp4-upotteita ei voida ladata)
 
 **2. only img**
 
