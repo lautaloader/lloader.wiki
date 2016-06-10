@@ -4,9 +4,9 @@
 
 ## Latauslinkit:
 
-### [ZIP jossa vain yksi ajettava tiedosto](https://github.com/lautaloader/lloader/raw/master/Downloads/One_executable/lautaloader102_onefile.zip) (suositeltu)
+### [ZIP jossa vain yksi ajettava tiedosto](https://github.com/lautaloader/lloader/raw/master/Downloads/One_executable/lautaloader102_onefile.zip)
 
-[ZIP jossa eritellyt tiedostot ja kansiot:](https://github.com/lautaloader/lloader/raw/master/Downloads/One_directory/lautaloader102_onedir.zip)
+### [ZIP jossa eritellyt tiedostot ja kansiot](https://github.com/lautaloader/lloader/raw/master/Downloads/One_directory/lautaloader102_onedir.zip)
 
 
 
@@ -20,6 +20,9 @@ Kaikissa ZIP-tiedostoissa on sisällytettynä tulkki ja tarvittavat lähdetiedos
 ZIP joka sisältää **pelkän ajettavan exe-tiedoston** avaa ohjelman hieman hitaammin, mutta on "kätevämpi".
 
 ZIP joka sisältää **tiedostot ja kansiot eriteltyinä** avaa ohjelman hieman nopeammin.
+
+_Vinkki: Vaihtoehtoisesti voit asettaa vaikka työpöydällesi pikakuvakkeen tästä kansiosta löytyvään exe-tiedostoon,
+jolloin saat nopeasti avautuvan tiedoston, eikä sinun tarvitse vaivautua avaamaan kansioita._
 
 Kaikki versiot ohjelmasta toimivat muutoin identtisesti.
 
