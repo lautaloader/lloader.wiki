@@ -4,13 +4,13 @@
 
 ## Latauslinkit:
 
-### [ZIP jossa vain yksi ajettava tiedosto](https://github.com/lautaloader/lloader/raw/master/Downloads/One_executable/lautaloader102_onefile.zip)
+### [ZIP jossa vain yksi ajettava tiedosto](https://github.com/lautaloader/lloader/raw/master/Downloads/One_executable/lautaloader103_onefile.zip)
 
-### [ZIP jossa eritellyt tiedostot ja kansiot](https://github.com/lautaloader/lloader/raw/master/Downloads/One_directory/lautaloader102_onedir.zip)
+### [ZIP jossa eritellyt tiedostot ja kansiot](https://github.com/lautaloader/lloader/raw/master/Downloads/One_directory/lautaloader103_onedir.zip)
 
 
 
-[Python .py file](https://github.com/lautaloader/lloader/blob/master/lautaloader102.py)
+[Python .py file](https://github.com/lautaloader/lloader/blob/master/lautaloader103.py)
 
 ## Mitä eroa näillä on?
 Pelkän .py-tiedoston ajamiseen tarvitset Python-tulkin.
